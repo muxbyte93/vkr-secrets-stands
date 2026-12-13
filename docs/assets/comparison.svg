@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="310" viewBox="0 0 820 310" role="img">
+<title>Weighted decision  model</title><desc>Recalculated from the thesis matrix | scale 0–10, not a universal product ranking</desc>
+<rect width="820" height="310" rx="14" fill="#ffffff"/>
+<g font-family="system-ui,Segoe UI,sans-serif" fill="#172334">
+<text x="30" y="35" font-size="21" font-weight="700">Weighted decision  model</text>
+<text x="30" y="58" font-size="12" fill="#526477">Recalculated from the thesis matrix | scale 0–10, not a universal product ranking</text>
+<path d="M195.0 84V270" stroke="#e1e8ed"/><text x="195.0" y="290" text-anchor="middle" font-size="12">0</text>
+<path d="M307.0 84V270" stroke="#e1e8ed"/><text x="307.0" y="290" text-anchor="middle" font-size="12">2</text>
+<path d="M419.0 84V270" stroke="#e1e8ed"/><text x="419.0" y="290" text-anchor="middle" font-size="12">4</text>
+<path d="M531.0 84V270" stroke="#e1e8ed"/><text x="531.0" y="290" text-anchor="middle" font-size="12">6</text>
+<path d="M643.0 84V270" stroke="#e1e8ed"/><text x="643.0" y="290" text-anchor="middle" font-size="12">8</text>
+<path d="M755.0 84V270" stroke="#e1e8ed"/><text x="755.0" y="290" text-anchor="middle" font-size="12">10</text>
+<text x="180" y="111" text-anchor="end" font-size="14">ESO + Lockbox</text><rect x="195" y="93" width="478.80" height="26" rx="4" fill="#186c9c"/><text x="682.80" y="111" font-size="14" font-weight="600">8.55</text>
+<text x="180" y="156" text-anchor="end" font-size="14">Vault</text><rect x="195" y="138" width="442.96" height="26" rx="4" fill="#667c8f"/><text x="646.96" y="156" font-size="14" font-weight="600">7.91</text>
+<text x="180" y="201" text-anchor="end" font-size="14">Sealed Secrets</text><rect x="195" y="183" width="320.32" height="26" rx="4" fill="#667c8f"/><text x="524.32" y="201" font-size="14" font-weight="600">5.72</text>
+<text x="180" y="246" text-anchor="end" font-size="14">SOPS</text><rect x="195" y="228" width="275.52" height="26" rx="4" fill="#667c8f"/><text x="479.52" y="246" font-size="14" font-weight="600">4.92</text>
+</g></svg>

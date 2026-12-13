@@ -1,0 +1,9 @@
+criterion,weight_percent,vault,sealed_secrets,sops,eso_lockbox
+Security in target scenario,22,10,5,4,9
+Multiple environments,18,8,4,3,9
+Ease of use,15,5,9,8,8
+Automatic update,12,10,2,1,8
+Operational effort and cost,10,4,10,10,8
+Scalability,8,9,7,6,8
+Observability,5,10,3,2,7
+Fit to target cloud,10,7,6,6,10
