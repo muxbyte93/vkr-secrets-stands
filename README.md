@@ -1,6 +1,14 @@
 # Kubernetes Secrets Management
 
-**Master's thesis research | Practical engineering project, 2026**
+[![Portfolio CI](https://github.com/muxbyte93/vkr-secrets-stands/actions/workflows/portfolio-ci.yml/badge.svg?branch=main)](https://github.com/muxbyte93/vkr-secrets-stands/actions/workflows/portfolio-ci.yml)
+
+Practical master’s thesis research, ITMO University (2026): local/cloud pilot and reproducible analysis of Kubernetes secret-management approaches.
+
+**Stack:** Kubernetes · ESO · Lockbox · Helm · Python
+
+[Portfolio](https://github.com/muxbyte93/muxbyte93) · [CI checks](https://github.com/muxbyte93/vkr-secrets-stands/actions/workflows/portfolio-ci.yml)
+
+**Master's thesis research | ITMO University, 2026**
 
 A comparative study and experimental pilot for managing application secrets in Kubernetes. The selected architecture uses External Secrets Operator (ESO) and Yandex Lockbox as an external source of truth.
 
@@ -75,3 +83,7 @@ From the repository root, run:
 This verifies the derived tables and charts. To regenerate them, omit --check. It does not rerun the Kubernetes experiments.
 
 The thesis is a project of applied engineering research. This public summary is derived from its practical chapters and experimental records, not the full academic manuscript. Existing experiment files are retained. The demo uses synthetic values only; never put live credentials or real password fingerprints in this repository.
+
+## Automated verification
+
+CI recalculates the numerical summaries and charts without cloud credentials or cluster access. Historical experiments are not rerun.
